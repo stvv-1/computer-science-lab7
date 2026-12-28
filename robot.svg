@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1360" viewBox="0 0 940 1360">
+<title>Алгоритм правой руки</title><rect width="940" height="1360" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#163249">
+<ellipse cx="370" cy="50" rx="102" ry="31" fill="#d7f4eb" stroke="#375972" stroke-width="2"/>
+<text x="370" y="56.0" font-size="17">Начало</text>
+<rect x="200" y="114" width="340" height="62" fill="#eaf2fa" stroke="#375972" stroke-width="2"/>
+<text x="370" y="140.0" font-size="17">Прочитать строки карты</text>
+<text x="370" y="162.0" font-size="17">Найти S и G</text>
+<polygon points="185,265 370,211 555,265 370,319" fill="#fff3d6" stroke="#375972" stroke-width="2"/>
+<text x="370" y="271.0" font-size="17">Карта корректна?</text>
+<ellipse cx="775" cy="265" rx="102" ry="31" fill="#fce7df" stroke="#375972" stroke-width="2"/>
+<text x="775" y="271.0" font-size="17">Ошибка входа</text>
+<rect x="200" y="359" width="340" height="62" fill="#eaf2fa" stroke="#375972" stroke-width="2"/>
+<text x="370" y="385.0" font-size="17">Старт в S, курс на восток</text>
+<text x="370" y="407.0" font-size="17">Путь = [S], checks = 0, память пуста</text>
+<polygon points="185,515 370,461 555,515 370,569" fill="#fff3d6" stroke="#375972" stroke-width="2"/>
+<text x="370" y="521.0" font-size="17">Робот в G?</text>
+<ellipse cx="775" cy="515" rx="102" ry="31" fill="#d7f4eb" stroke="#375972" stroke-width="2"/>
+<text x="775" y="521.0" font-size="17">found</text>
+<polygon points="185,670 370,616 555,670 370,724" fill="#fff3d6" stroke="#375972" stroke-width="2"/>
+<text x="370" y="665.0" font-size="17">Позиция и курс</text>
+<text x="370" y="687.0" font-size="17">уже встречались?</text>
+<ellipse cx="775" cy="670" rx="102" ry="31" fill="#fce7df" stroke="#375972" stroke-width="2"/>
+<text x="775" y="676.0" font-size="17">cycle</text>
+<rect x="200" y="764" width="340" height="62" fill="#eaf2fa" stroke="#375972" stroke-width="2"/>
+<text x="370" y="790.0" font-size="17">Запомнить позицию и курс</text>
+<text x="370" y="812.0" font-size="17">Начать перебор с правого хода</text>
+<polygon points="185,920 370,866 555,920 370,974" fill="#fff3d6" stroke="#375972" stroke-width="2"/>
+<text x="370" y="915.0" font-size="17">Остались варианты</text>
+<text x="370" y="937.0" font-size="17">хода?</text>
+<ellipse cx="775" cy="920" rx="102" ry="31" fill="#fce7df" stroke="#375972" stroke-width="2"/>
+<text x="775" y="926.0" font-size="17">trapped</text>
+<rect x="200" y="1014" width="340" height="62" fill="#eaf2fa" stroke="#375972" stroke-width="2"/>
+<text x="370" y="1040.0" font-size="17">Взять следующий ход, checks + 1</text>
+<text x="370" y="1062.0" font-size="17">Вправо, прямо, влево, назад</text>
+<polygon points="185,1170 370,1116 555,1170 370,1224" fill="#fff3d6" stroke="#375972" stroke-width="2"/>
+<text x="370" y="1165.0" font-size="17">Внутри карты</text>
+<text x="370" y="1187.0" font-size="17">и нет стены?</text>
+<rect x="200" y="1269" width="340" height="62" fill="#eaf2fa" stroke="#375972" stroke-width="2"/>
+<text x="370" y="1295.0" font-size="17">Сменить курс, сделать шаг</text>
+<text x="370" y="1317.0" font-size="17">Добавить координаты в путь</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,81 370,114"/>
+<polygon fill="#375972" points="370,114 375,104 365,104"/>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,176 370,211"/>
+<polygon fill="#375972" points="370,211 375,201 365,201"/>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,319 370,359"/>
+<polygon fill="#375972" points="370,359 375,349 365,349"/>
+<text x="395" y="344.0" font-size="15">Да</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,421 370,461"/>
+<polygon fill="#375972" points="370,461 375,451 365,451"/>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,569 370,616"/>
+<polygon fill="#375972" points="370,616 375,606 365,606"/>
+<text x="395" y="594.0" font-size="15">Нет</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,724 370,764"/>
+<polygon fill="#375972" points="370,764 375,754 365,754"/>
+<text x="395" y="749.0" font-size="15">Нет</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,826 370,866"/>
+<polygon fill="#375972" points="370,866 375,856 365,856"/>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,974 370,1014"/>
+<polygon fill="#375972" points="370,1014 375,1004 365,1004"/>
+<text x="395" y="999.0" font-size="15">Да</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,1076 370,1116"/>
+<polygon fill="#375972" points="370,1116 375,1106 365,1106"/>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="370,1224 370,1269"/>
+<polygon fill="#375972" points="370,1269 375,1259 365,1259"/>
+<text x="395" y="1249.0" font-size="15">Да</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="555,265 673,265"/>
+<polygon fill="#375972" points="673,265 663,270 663,260"/>
+<text x="610" y="255.0" font-size="15">Нет</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="555,515 673,515"/>
+<polygon fill="#375972" points="673,515 663,520 663,510"/>
+<text x="610" y="505.0" font-size="15">Да</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="555,670 673,670"/>
+<polygon fill="#375972" points="673,670 663,675 663,665"/>
+<text x="610" y="660.0" font-size="15">Да</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="555,920 673,920"/>
+<polygon fill="#375972" points="673,920 663,925 663,915"/>
+<text x="610" y="910.0" font-size="15">Нет</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="185,1170 128,1170 128,920 185,920"/>
+<polygon fill="#375972" points="185,920 175,925 175,915"/>
+<text x="153" y="1157.0" font-size="15">Нет</text>
+<polyline fill="none" stroke="#375972" stroke-width="2" points="200,1300 49,1300 49,515 185,515"/>
+<polygon fill="#375972" points="185,515 175,520 175,510"/>
+</g></svg>
